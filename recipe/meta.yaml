@@ -3,7 +3,7 @@
 
 package:
   name: r-rttf2pt1
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab7d35a3be376a09e1459b2735ec3000b694f84c4e2687aa1e00c43d860f0ad7
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
